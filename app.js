@@ -150,7 +150,7 @@ window.RENTOMINTO_CONFIG = {
       item.image3d ||
       item.image ||
       (item.images && item.images[0] && (item.images[0].src || item.images[0])) ||
-      'assets/3d/tr-005-foldable.jpg';
+      'assets/products/TR-005.jpg';
     const inStock =
       typeof item.inStock === 'boolean'
         ? item.inStock
@@ -165,6 +165,7 @@ window.RENTOMINTO_CONFIG = {
       specBadge: item.specBadge ? String(item.specBadge) : '',
       description: String(description).replace(/<[^>]+>/g, '').slice(0, 140),
       image3d: String(image3d),
+      imageFit: item.imageFit === 'cover' ? 'cover' : 'contain',
       watermark: item.watermark || 'run',
       watermarkType: item.watermarkType || 'icon',
       whatsappTag: item.whatsappTag || 'GADS-' + String(id).toUpperCase().slice(0, 10),
@@ -327,11 +328,26 @@ window.RENTOMINTO_CONFIG = {
       })
       .join('');
 
+    const isCover = product.imageFit === 'cover';
+    const mediaClass = isCover
+      ? 'rm-card__media rm-card__media--cover'
+      : 'rm-card__media rm-card__media--blur-fill';
+    const bgFillHtml = isCover
+      ? ''
+      : '<img src="' +
+        escapeHtml(product.image3d) +
+        '" alt="" aria-hidden="true" class="rm-card__media-bg" loading="' +
+        loadingAttr +
+        '" />';
+
     return (
       '<article class="rm-card" data-category="' +
       escapeHtml(product.category) +
       '">' +
-      '<div class="rm-card__media">' +
+      '<div class="' +
+      mediaClass +
+      '">' +
+      bgFillHtml +
       '<span class="rm-card__cat">' +
       escapeHtml(product.category) +
       '</span>' +
@@ -339,7 +355,7 @@ window.RENTOMINTO_CONFIG = {
       escapeHtml(product.image3d) +
       '" alt="' +
       escapeHtml(product.name) +
-      ' on rent" class="rm-card__img" width="400" height="300" loading="' +
+      ' on rent" class="rm-card__img" width="500" height="400" loading="' +
       loadingAttr +
       '" />' +
       '</div>' +

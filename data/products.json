@@ -8,7 +8,8 @@
       "category": "Treadmills",
       "specBadge": "4.0 HP Peak • 115 kg • 15-Level Incline",
       "description": "Motorised treadmill with 0.8–14 km/h speed and 1260 × 420 mm running deck.",
-      "image3d": "assets/3d/tr-001-incline.jpg",
+      "image3d": "assets/products/TR-001.jpg",
+      "imageFit": "contain",
       "whatsappTag": "GADS-TR001",
       "keywords": ["tr-001", "tr001", "motorised", "treadmill", "auto incline", "4.0hp", "115kg"],
       "inStock": true
@@ -19,7 +20,8 @@
       "category": "Treadmills",
       "specBadge": "5.0 HP Peak • 120 kg • 15-Level Incline",
       "description": "Motorised treadmill up to 18 km/h with wider 1260 × 450 mm running deck.",
-      "image3d": "assets/3d/tr-001-incline.jpg",
+      "image3d": "assets/products/TR-002.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-TR002",
       "keywords": ["tr-002", "tr002", "motorised", "treadmill", "auto incline", "5.0hp", "120kg"],
       "inStock": true
@@ -30,7 +32,8 @@
       "category": "Treadmills",
       "specBadge": "Slim Frame • Tablet Holder",
       "description": "Compact space-saving frame with built-in phone/tablet holder and handlebar console.",
-      "image3d": "assets/3d/tr-005-foldable.jpg",
+      "image3d": "assets/products/TR-003.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-TR003",
       "keywords": ["tr-003", "tr003", "compact", "slim", "tablet holder", "treadmill"],
       "inStock": true
@@ -41,7 +44,8 @@
       "category": "Treadmills",
       "specBadge": "2.5 HP • 120 kg • Massage",
       "description": "Slim walking pad with vibration massage modes and remote. Ideal for home and WFH.",
-      "image3d": "assets/3d/tr-004-walking-pad.jpg",
+      "image3d": "assets/products/TR-004.jpg",
+      "imageFit": "contain",
       "whatsappTag": "GADS-TR004",
       "keywords": ["tr-004", "tr004", "walking pad", "under desk", "wfh", "massage", "2.5hp"],
       "inStock": true
@@ -52,7 +56,8 @@
       "category": "Treadmills",
       "specBadge": "5.5 HP Peak • 130 kg • Foldable",
       "description": "Space-saving foldable treadmill built for daily jogging and easy apartment storage.",
-      "image3d": "assets/3d/tr-005-foldable.jpg",
+      "image3d": "assets/products/TR-005.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-TR005",
       "keywords": ["tr-005", "tr005", "foldable", "folding", "5.5hp", "130kg", "treadmill"],
       "inStock": true
@@ -63,7 +68,8 @@
       "category": "Treadmills",
       "specBadge": "15-Level Incline • 115–125 kg",
       "description": "Home motorised treadmill with auto incline and cushioned shock-absorption deck.",
-      "image3d": "assets/3d/tr-001-incline.jpg",
+      "image3d": "assets/products/TR-006.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-TR006",
       "keywords": ["tr-006", "tr006", "motorised", "auto incline", "shock absorption", "treadmill"],
       "inStock": true
@@ -74,7 +80,8 @@
       "category": "Treadmills",
       "specBadge": "LCD Console • Quick Keys",
       "description": "Large LCD programme console, quick speed & incline keys, and full-length side rails.",
-      "image3d": "assets/3d/tr-001-incline.jpg",
+      "image3d": "assets/products/TR-007.jpg",
+      "imageFit": "contain",
       "whatsappTag": "GADS-TR007",
       "keywords": ["tr-007", "tr007", "lcd", "console", "quick keys", "side rails", "treadmill"],
       "inStock": true
@@ -85,7 +92,8 @@
       "category": "Treadmills",
       "specBadge": "15.6\" Wi-Fi • 6.0 HP • 140 kg",
       "description": "Flagship touchscreen motorised treadmill for smooth, high-capacity home workouts.",
-      "image3d": "assets/3d/tr-008-touchscreen.jpg",
+      "image3d": "assets/products/TR-008.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-TR008",
       "keywords": ["tr-008", "tr008", "touchscreen", "wifi", "15.6", "6.0hp", "140kg", "treadmill"],
       "inStock": true
@@ -96,7 +104,8 @@
       "category": "Cycles",
       "specBadge": "Heavy Flywheel • High Intensity",
       "description": "Sturdy indoor spin bike designed for intense cardio and endurance sessions.",
-      "image3d": "assets/3d/cy-001-exercise-cycle.jpg",
+      "image3d": "assets/products/CY-001.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-CY001",
       "keywords": ["cy-001", "cy001", "spin bike", "cycle", "flywheel", "intense"],
       "inStock": true
@@ -107,7 +116,8 @@
       "category": "Cycles",
       "specBadge": "Upright • Everyday Cardio",
       "description": "Comfortable upright exercise cycle suited for everyday home cardio.",
-      "image3d": "assets/3d/cy-002-upright.jpg",
+      "image3d": "assets/products/CY-002.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-CY002",
       "keywords": ["cy-002", "cy002", "upright bike", "exercise cycle", "cardio"],
       "inStock": true
@@ -118,7 +128,8 @@
       "category": "Cycles",
       "specBadge": "Auto Resistance • Console",
       "description": "Auto-resistance system with programme console and height-adjustable seat.",
-      "image3d": "assets/3d/cy-002-upright.jpg",
+      "image3d": "assets/products/CY-003.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-CY003",
       "keywords": ["cy-003", "cy003", "upright", "auto resistance", "console", "cycle"],
       "inStock": true
@@ -129,7 +140,8 @@
       "category": "Cycles",
       "specBadge": "Back Support • Low Impact",
       "description": "Ergonomic recumbent cycle with full back support for gentle, joint-friendly workouts.",
-      "image3d": "assets/3d/cy-004-recumbent.jpg",
+      "image3d": "assets/products/CY-004.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-CY004",
       "keywords": ["cy-004", "cy004", "recumbent", "back support", "low impact", "cycle"],
       "inStock": true
@@ -140,7 +152,8 @@
       "category": "Cycles",
       "specBadge": "Compact • Smooth Ride",
       "description": "Compact home upright bike offering smooth pedaling and simple daily tracking.",
-      "image3d": "assets/3d/cy-002-upright.jpg",
+      "image3d": "assets/products/CY-005.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-CY005",
       "keywords": ["cy-005", "cy005", "upright bike", "compact", "cycle"],
       "inStock": true
@@ -151,7 +164,8 @@
       "category": "Cycles",
       "specBadge": "Magnetic • Quiet Ride",
       "description": "Smooth, quiet magnetic resistance spin bike built for home cardio intervals.",
-      "image3d": "assets/3d/cy-001-exercise-cycle.jpg",
+      "image3d": "assets/products/CY-006.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-CY006",
       "keywords": ["cy-006", "cy006", "magnetic", "spin bike", "silent", "cycle"],
       "inStock": true
@@ -162,7 +176,8 @@
       "category": "Cross trainers",
       "specBadge": "2-in-1 • Full-Body Cardio",
       "description": "Dual-action elliptical cross trainer and bike combo for smooth full-body workouts.",
-      "image3d": "assets/3d/el-001-cross-trainer.jpg",
+      "image3d": "assets/products/EL-001.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-EL001",
       "keywords": ["el-001", "el001", "cross trainer", "elliptical", "2-in-1", "bike"],
       "inStock": true
@@ -173,7 +188,8 @@
       "category": "Cross trainers",
       "specBadge": "2-in-1 • Joint-Friendly",
       "description": "Low-impact elliptical cross trainer with dual moving arms and seated cycling mode.",
-      "image3d": "assets/3d/el-001-cross-trainer.jpg",
+      "image3d": "assets/products/EL-002.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-EL002",
       "keywords": ["el-002", "el002", "cross trainer", "elliptical", "2-in-1", "full body"],
       "inStock": true
@@ -184,7 +200,8 @@
       "category": "Cross trainers",
       "specBadge": "Commercial-Style • Heavy Duty",
       "description": "Full-size standing elliptical built for smooth, heavy-duty full-body cardio.",
-      "image3d": "assets/3d/el-003-commercial.jpg",
+      "image3d": "assets/products/EL-003.jpg",
+      "imageFit": "cover",
       "whatsappTag": "GADS-EL003",
       "keywords": ["el-003", "el003", "commercial", "cross trainer", "elliptical", "standing"],
       "inStock": true
