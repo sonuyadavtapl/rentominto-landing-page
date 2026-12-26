@@ -1,0 +1,193 @@
+{
+  "catalogName": "RentoMinto Complete Product Catalog",
+  "lastSynced": "2026-12-26T13:15:00+05:30",
+  "products": [
+    {
+      "id": "tr-001",
+      "name": "TR-001 Motorised treadmill",
+      "category": "Treadmills",
+      "specBadge": "4.0 HP Peak • 115 kg • 15-Level Incline",
+      "description": "Motorised treadmill with 0.8–14 km/h speed and 1260 × 420 mm running deck.",
+      "image3d": "assets/3d/tr-001-incline.jpg",
+      "whatsappTag": "GADS-TR001",
+      "keywords": ["tr-001", "tr001", "motorised", "treadmill", "auto incline", "4.0hp", "115kg"],
+      "inStock": true
+    },
+    {
+      "id": "tr-002",
+      "name": "TR-002 Motorised treadmill",
+      "category": "Treadmills",
+      "specBadge": "5.0 HP Peak • 120 kg • 15-Level Incline",
+      "description": "Motorised treadmill up to 18 km/h with wider 1260 × 450 mm running deck.",
+      "image3d": "assets/3d/tr-001-incline.jpg",
+      "whatsappTag": "GADS-TR002",
+      "keywords": ["tr-002", "tr002", "motorised", "treadmill", "auto incline", "5.0hp", "120kg"],
+      "inStock": true
+    },
+    {
+      "id": "tr-003",
+      "name": "TR-003 Compact treadmill",
+      "category": "Treadmills",
+      "specBadge": "Slim Frame • Tablet Holder",
+      "description": "Compact space-saving frame with built-in phone/tablet holder and handlebar console.",
+      "image3d": "assets/3d/tr-005-foldable.jpg",
+      "whatsappTag": "GADS-TR003",
+      "keywords": ["tr-003", "tr003", "compact", "slim", "tablet holder", "treadmill"],
+      "inStock": true
+    },
+    {
+      "id": "tr-004",
+      "name": "TR-004 Under-desk walking pad",
+      "category": "Treadmills",
+      "specBadge": "2.5 HP • 120 kg • Massage",
+      "description": "Slim walking pad with vibration massage modes and remote. Ideal for home and WFH.",
+      "image3d": "assets/3d/tr-004-walking-pad.jpg",
+      "whatsappTag": "GADS-TR004",
+      "keywords": ["tr-004", "tr004", "walking pad", "under desk", "wfh", "massage", "2.5hp"],
+      "inStock": true
+    },
+    {
+      "id": "tr-005",
+      "name": "TR-005 Foldable treadmill",
+      "category": "Treadmills",
+      "specBadge": "5.5 HP Peak • 130 kg • Foldable",
+      "description": "Space-saving foldable treadmill built for daily jogging and easy apartment storage.",
+      "image3d": "assets/3d/tr-005-foldable.jpg",
+      "whatsappTag": "GADS-TR005",
+      "keywords": ["tr-005", "tr005", "foldable", "folding", "5.5hp", "130kg", "treadmill"],
+      "inStock": true
+    },
+    {
+      "id": "tr-006",
+      "name": "TR-006 Motorised treadmill",
+      "category": "Treadmills",
+      "specBadge": "15-Level Incline • 115–125 kg",
+      "description": "Home motorised treadmill with auto incline and cushioned shock-absorption deck.",
+      "image3d": "assets/3d/tr-001-incline.jpg",
+      "whatsappTag": "GADS-TR006",
+      "keywords": ["tr-006", "tr006", "motorised", "auto incline", "shock absorption", "treadmill"],
+      "inStock": true
+    },
+    {
+      "id": "tr-007",
+      "name": "TR-007 Motorised treadmill",
+      "category": "Treadmills",
+      "specBadge": "LCD Console • Quick Keys",
+      "description": "Large LCD programme console, quick speed & incline keys, and full-length side rails.",
+      "image3d": "assets/3d/tr-001-incline.jpg",
+      "whatsappTag": "GADS-TR007",
+      "keywords": ["tr-007", "tr007", "lcd", "console", "quick keys", "side rails", "treadmill"],
+      "inStock": true
+    },
+    {
+      "id": "tr-008",
+      "name": "TR-008 Touchscreen treadmill",
+      "category": "Treadmills",
+      "specBadge": "15.6\" Wi-Fi • 6.0 HP • 140 kg",
+      "description": "Flagship touchscreen motorised treadmill for smooth, high-capacity home workouts.",
+      "image3d": "assets/3d/tr-008-touchscreen.jpg",
+      "whatsappTag": "GADS-TR008",
+      "keywords": ["tr-008", "tr008", "touchscreen", "wifi", "15.6", "6.0hp", "140kg", "treadmill"],
+      "inStock": true
+    },
+    {
+      "id": "cy-001",
+      "name": "CY-001 Spin bike",
+      "category": "Cycles",
+      "specBadge": "Heavy Flywheel • High Intensity",
+      "description": "Sturdy indoor spin bike designed for intense cardio and endurance sessions.",
+      "image3d": "assets/3d/cy-001-exercise-cycle.jpg",
+      "whatsappTag": "GADS-CY001",
+      "keywords": ["cy-001", "cy001", "spin bike", "cycle", "flywheel", "intense"],
+      "inStock": true
+    },
+    {
+      "id": "cy-002",
+      "name": "CY-002 Upright bike",
+      "category": "Cycles",
+      "specBadge": "Upright • Everyday Cardio",
+      "description": "Comfortable upright exercise cycle suited for everyday home cardio.",
+      "image3d": "assets/3d/cy-002-upright.jpg",
+      "whatsappTag": "GADS-CY002",
+      "keywords": ["cy-002", "cy002", "upright bike", "exercise cycle", "cardio"],
+      "inStock": true
+    },
+    {
+      "id": "cy-003",
+      "name": "CY-003 Upright bike, auto resistance",
+      "category": "Cycles",
+      "specBadge": "Auto Resistance • Console",
+      "description": "Auto-resistance system with programme console and height-adjustable seat.",
+      "image3d": "assets/3d/cy-002-upright.jpg",
+      "whatsappTag": "GADS-CY003",
+      "keywords": ["cy-003", "cy003", "upright", "auto resistance", "console", "cycle"],
+      "inStock": true
+    },
+    {
+      "id": "cy-004",
+      "name": "CY-004 Recumbent bike",
+      "category": "Cycles",
+      "specBadge": "Back Support • Low Impact",
+      "description": "Ergonomic recumbent cycle with full back support for gentle, joint-friendly workouts.",
+      "image3d": "assets/3d/cy-004-recumbent.jpg",
+      "whatsappTag": "GADS-CY004",
+      "keywords": ["cy-004", "cy004", "recumbent", "back support", "low impact", "cycle"],
+      "inStock": true
+    },
+    {
+      "id": "cy-005",
+      "name": "CY-005 Upright bike",
+      "category": "Cycles",
+      "specBadge": "Compact • Smooth Ride",
+      "description": "Compact home upright bike offering smooth pedaling and simple daily tracking.",
+      "image3d": "assets/3d/cy-002-upright.jpg",
+      "whatsappTag": "GADS-CY005",
+      "keywords": ["cy-005", "cy005", "upright bike", "compact", "cycle"],
+      "inStock": true
+    },
+    {
+      "id": "cy-006",
+      "name": "CY-006 Magnetic spin bike",
+      "category": "Cycles",
+      "specBadge": "Magnetic • Quiet Ride",
+      "description": "Smooth, quiet magnetic resistance spin bike built for home cardio intervals.",
+      "image3d": "assets/3d/cy-001-exercise-cycle.jpg",
+      "whatsappTag": "GADS-CY006",
+      "keywords": ["cy-006", "cy006", "magnetic", "spin bike", "silent", "cycle"],
+      "inStock": true
+    },
+    {
+      "id": "el-001",
+      "name": "EL-001 2-in-1 cross trainer and bike",
+      "category": "Cross trainers",
+      "specBadge": "2-in-1 • Full-Body Cardio",
+      "description": "Dual-action elliptical cross trainer and bike combo for smooth full-body workouts.",
+      "image3d": "assets/3d/el-001-cross-trainer.jpg",
+      "whatsappTag": "GADS-EL001",
+      "keywords": ["el-001", "el001", "cross trainer", "elliptical", "2-in-1", "bike"],
+      "inStock": true
+    },
+    {
+      "id": "el-002",
+      "name": "EL-002 2-in-1 cross trainer and bike",
+      "category": "Cross trainers",
+      "specBadge": "2-in-1 • Joint-Friendly",
+      "description": "Low-impact elliptical cross trainer with dual moving arms and seated cycling mode.",
+      "image3d": "assets/3d/el-001-cross-trainer.jpg",
+      "whatsappTag": "GADS-EL002",
+      "keywords": ["el-002", "el002", "cross trainer", "elliptical", "2-in-1", "full body"],
+      "inStock": true
+    },
+    {
+      "id": "el-003",
+      "name": "EL-003 Commercial-style cross trainer",
+      "category": "Cross trainers",
+      "specBadge": "Commercial-Style • Heavy Duty",
+      "description": "Full-size standing elliptical built for smooth, heavy-duty full-body cardio.",
+      "image3d": "assets/3d/el-003-commercial.jpg",
+      "whatsappTag": "GADS-EL003",
+      "keywords": ["el-003", "el003", "commercial", "cross trainer", "elliptical", "standing"],
+      "inStock": true
+    }
+  ]
+}

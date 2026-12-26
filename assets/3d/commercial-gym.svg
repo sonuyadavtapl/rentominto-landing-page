@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" fill="none">
+  <defs>
+    <linearGradient id="cgFloor" x1="22" y1="112" x2="178" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E5E7EB"/>
+    </linearGradient>
+    <linearGradient id="cgDark" x1="40" y1="24" x2="155" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#262E3A"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2A0508" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#2A0508" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cgGlow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="9" stdDeviation="6" flood-color="#2B0407" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="100" cy="172" rx="76" ry="14" fill="url(#floorShadow)"/>
+
+  <g filter="url(#cgGlow)">
+    <!-- Isometric gym platform floor -->
+    <polygon points="100,98 178,132 100,166 22,132" fill="url(#cgFloor)"/>
+    <polygon points="22,132 100,166 100,175 22,141" fill="#9CA3AF"/>
+    <polygon points="100,166 178,132 178,141 100,175" fill="#1F2937"/>
+
+    <!-- Mini treadmill #1 on left -->
+    <polygon points="48,128 84,114 96,120 60,134" fill="#111820"/>
+    <path d="M84 114L80 92L92 88L96 116" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <rect x="74" y="80" width="22" height="14" rx="4" transform="rotate(-14 74 80)" fill="#1F2937"/>
+
+    <!-- Mini treadmill #2 center -->
+    <polygon points="78,140 116,124 128,130 90,146" fill="#0D1117"/>
+    <path d="M116 124L112 100L124 96L128 126" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <rect x="106" y="88" width="24" height="14" rx="4" transform="rotate(-14 106 88)" fill="#111820"/>
+
+    <!-- Mini exercise cycle right -->
+    <circle cx="138" cy="128" r="12" fill="#111820"/>
+    <circle cx="138" cy="128" r="5.5" fill="#FFFFFF"/>
+    <path d="M126 134L138 110L148 114" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Floating commercial badge above -->
+    <rect x="64" y="24" width="72" height="40" rx="14" fill="url(#cgDark)"/>
+    <path d="M82 44H90L95 34L103 54L109 40L113 44H119" stroke="#25D366" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

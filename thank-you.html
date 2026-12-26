@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Quote Request Received — RentoMinto</title>
+  <meta name="theme-color" content="#FD0100" />
+  <link rel="icon" type="image/png" href="assets/logo/rentominto-logo.png" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="thankyou-page">
+  <main class="thankyou-card">
+    <img
+      src="assets/logo/rentominto-logo.png"
+      alt="RentoMinto"
+      class="thankyou-logo"
+      width="156"
+      height="37"
+    />
+    <div class="thankyou-check" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="20 6 9 17 4 12" />
+      </svg>
+    </div>
+    <h1>Request received</h1>
+    <p>Your inquiry has been logged and WhatsApp should open with your details pre-filled. If WhatsApp did not open, tap the button below.</p>
+
+    <div class="summary-box" id="lead-summary">
+      <div><strong>Machine</strong><span id="sum-product">—</span></div>
+      <div><strong>City</strong><span id="sum-city">—</span></div>
+    </div>
+
+    <div class="thankyou-actions">
+      <a id="ty-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+        Continue on WhatsApp
+      </a>
+      <a href="index.html" class="btn btn-outline">Back to machines</a>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const WHATSAPP_NUMBER = '919372942347';
+      const params = new URLSearchParams(window.location.search);
+      let lead = {};
+      try {
+        lead = JSON.parse(sessionStorage.getItem('rm_last_lead') || '{}');
+      } catch (_) {}
+
+      const product = lead.product || params.get('product') || 'Fitness Equipment';
+      const city = lead.city || params.get('city') || 'Not specified';
+
+      document.getElementById('sum-product').textContent = product;
+      document.getElementById('sum-city').textContent = city;
+
+      const fallbackMsg =
+        (lead.name ? 'Hi RentoMinto, I am ' + lead.name + '. ' : 'Hi RentoMinto, ') +
+        'I want rental pricing for ' +
+        product +
+        ' in ' +
+        city +
+        (lead.phone ? '\nPhone: ' + lead.phone : '') +
+        ' (Ref: GADS-THANKYOU)';
+
+      document.getElementById('ty-wa-btn').href =
+        lead.waUrl ||
+        'https://wa.me/' + encodeURIComponent(WHATSAPP_NUMBER) + '?text=' + encodeURIComponent(fallbackMsg);
+
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'conversion_thank_you',
+        product_name: product,
+        city: city
+      });
+    })();
+  </script>
+</body>
+</html>
